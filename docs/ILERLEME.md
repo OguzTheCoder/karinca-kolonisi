@@ -2,7 +2,7 @@
 
 ## 4 Aralık 2026 · Teslim bilgileri ve GitHub deposu
 
-Notebook’un ilk hücresindeki ad, soyad ve öğrenci numarası alanları dolduruldu. [GitHub deposu](https://github.com/OguzTheCoder/karinca-kolonisi) özel olarak oluşturuldu ve bağlantısı aynı hücreye eklendi. Geoapify anahtarı ve yerel çalışma dosyaları `.gitignore` kapsamındadır.
+Notebook’un ilk hücresindeki ad, soyad ve öğrenci numarası alanları dolduruldu. [GitHub deposu](https://github.com/OguzTheCoder/karinca-kolonisi) özel olarak oluşturuldu ve bağlantısı aynı hücreye eklendi. 18 proje dosyası `main` dalına yüklendi ve uzak commit yerel commit ile eşleşti. Geoapify anahtarı ve yerel çalışma dosyaları `.gitignore` kapsamındadır.
 
 ## 4 Aralık 2026 · Proje dosyaları ve teslim alanları denetlendi
 

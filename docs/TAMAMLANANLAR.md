@@ -4,7 +4,7 @@ Her işin sonunda tarih, tamamlanan sonuç ve sonucun nasıl doğrulandığı k�
 
 ## 4 Aralık 2026
 
-- **Teslim bilgileri ve GitHub deposu.** Notebook’un ilk hücresi dolduruldu. `karinca-kolonisi` deposu oluşturuldu ve GitHub’da özel görünürlüğü doğrulandı. Depo bağlantısı notebook’a işlendi.
+- **Teslim bilgileri ve GitHub deposu.** Notebook’un ilk hücresi dolduruldu. `karinca-kolonisi` deposunun özel görünürlüğü doğrulandı. Depo bağlantısı notebook’a işlendi. Yüklenen `main` dalının commit’i yerel commit ile eşleşti ve Geoapify anahtarının teslim dosyalarında bulunmadığı doğrulandı.
 - **Proje dosyalarının güncellik denetimi.** 19 dosya rehberle karşılaştırıldı. Aktif giriş noktaları, 20 OSM kaydı, PDF ve anahtar dışlama kuralı doğrulandı. Pydeck bağımlılığı açıkça belirtildi ve eski sağlayıcı denemeleri belge kayıtlarında geçmişe alındı.
 - **20 mağazalı gerçek sürüş rotası.** OSM kaynaklı 20 nokta ilçe sınırı içinde doğrulandı. Canlı Geoapify matrisi 380 yönlü sürüş mesafesini, rota geometrisi 19 etabı döndürdü. Streamlit canlı testi 20 benzersiz ziyaret ve harita bileşenini, notebook testi sabit tohumla 36,115 km’lik sonucu doğruladı.
 - **Geoapify canlı pilotu.** Karınca Kolonisi için Free plan ve yerel API anahtarı doğrulandı. G-Mall ve MarkAntalya arasında 4.920 m ve 5.007 m yönlü mesafeler alındı. 149 koordinatlı rota geometrisi ve 4,92 km’lik Streamlit çıktısı canlı testle doğrulandı.
