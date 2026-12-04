@@ -1,0 +1,7 @@
+/AGENTS.md
+.env
+.streamlit/secrets.toml
+figure/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
